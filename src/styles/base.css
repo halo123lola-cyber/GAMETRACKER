@@ -1,0 +1,67 @@
+/* Reset y Estilos Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body, #root, .app-container {
+    height: 100%;
+    min-height: 100vh;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--primary-background);
+    color: var(--text-light);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+    color: var(--accent-primary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #d13a52; /* Un tono más oscuro del acento */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--text-light);
+    margin-bottom: var(--spacing-md);
+}
+
+ul {
+    list-style: none;
+}
+
+/* Clases de utilidad */
+.empty-state {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 1.2rem;
+    padding: var(--spacing-xl);
+    margin-top: var(--spacing-xl);
+}
+
+.loading-message, .error-message {
+    text-align: center;
+    font-size: 1.3rem;
+    padding: var(--spacing-xl);
+    margin-top: var(--spacing-xl);
+    color: var(--text-secondary);
+}
+
+.error-message {
+    color: var(--error-color);
+}
+
+.error-text {
+    color: var(--error-color);
+    font-size: 0.85rem;
+    margin-top: var(--spacing-xs);
+}

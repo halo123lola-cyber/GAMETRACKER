@@ -1,0 +1,63 @@
+.button {
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--border-radius-md);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease, box-shadow 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    font-family: var(--font-body);
+    font-weight: 600;
+}
+
+.button.primary {
+    background-color: var(--accent-primary);
+    color: white;
+    border: none;
+    box-shadow: var(--box-shadow-sm);
+}
+
+.button.primary:hover {
+    background-color: #d13a52; /* Un poco más oscuro */
+    box-shadow: 0 6px 16px rgba(233, 69, 96, 0.4);
+}
+
+.button.secondary {
+    background-color: transparent;
+    border: 1px solid var(--text-secondary);
+    color: var(--text-secondary);
+}
+
+.button.secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--text-light);
+    border-color: var(--text-light);
+}
+
+.button.small {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    font-size: 0.85rem;
+}
+
+.edit-btn {
+    background-color: var(--accent-primary);
+    color: white;
+    border: none;
+}
+
+.edit-btn:hover {
+    background-color: #d13a52;
+}
+
+.delete-btn {
+    background-color: transparent;
+    border: 1px solid var(--accent-primary);
+    color: var(--accent-primary);
+}
+
+.delete-btn:hover {
+    background-color: rgba(233, 69, 96, 0.1);
+    color: white;
+}

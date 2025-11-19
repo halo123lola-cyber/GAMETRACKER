@@ -1,0 +1,77 @@
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xxl);
+}
+
+.stat-card {
+    background-color: var(--secondary-color);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-xl);
+    box-shadow: var(--box-shadow-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 180px;
+    justify-content: center;
+}
+
+.stat-card-label {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.stat-card-value {
+    font-family: var(--font-heading);
+    color: var(--accent-primary);
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.stat-card-value.small {
+    font-size: 2.8rem;
+}
+
+.stat-card-rating {
+    display: flex;
+    align-items: center;
+    color: gold; /* Color principal de las estrellas en stats */
+    justify-content: center;
+}
+
+.stat-card-rating .average-text {
+    font-family: var(--font-heading);
+    color: var(--accent-primary);
+    margin-left: var(--spacing-sm);
+    font-size: 2rem; /* Ajusta si es necesario */
+}
+
+.chart-container {
+    background-color: var(--secondary-color);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-xl);
+    box-shadow: var(--box-shadow-md);
+}
+
+.chart-container h3 {
+    font-family: var(--font-heading);
+    color: var(--text-light);
+    font-size: 1.6rem;
+    margin-bottom: var(--spacing-lg);
+}
+
+@media (max-width: 768px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    .stat-card-value {
+        font-size: 3rem;
+    }
+    .stat-card-rating .average-text {
+        font-size: 1.8rem;
+    }
+}

@@ -1,0 +1,84 @@
+.review-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.review-card {
+    background-color: var(--secondary-color);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-lg);
+    box-shadow: var(--box-shadow-md);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-card-image {
+    width: 80px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: var(--border-radius-sm);
+    flex-shrink: 0; /* Evita que la imagen se comprima */
+}
+
+.review-card-content {
+    flex-grow: 1;
+}
+
+.review-card-game-title {
+    font-family: var(--font-heading);
+    color: var(--accent-primary);
+    font-size: 1.4rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.review-card-rating {
+    display: flex;
+    align-items: center;
+    margin-bottom: var(--spacing-sm);
+}
+
+.review-card-text {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: var(--spacing-md);
+    max-height: 70px; /* Limitar altura para vista previa */
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.review-card-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-sm);
+}
+
+@media (max-width: 480px) {
+    .review-card {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        padding: var(--spacing-md);
+    }
+    .review-card-image {
+        margin-bottom: var(--spacing-md);
+        width: 100px;
+        height: 120px;
+    }
+    .review-card-game-title {
+        font-size: 1.2rem;
+    }
+    .review-card-text {
+        max-height: none; /* Mostrar todo el texto en móvil */
+    }
+    .review-card-actions {
+        width: 100%;
+        justify-content: stretch;
+    }
+    .review-card-actions .button {
+        flex-grow: 1;
+    }
+}

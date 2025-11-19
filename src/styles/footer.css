@@ -1,0 +1,11 @@
+.footer {
+    background-color: var(--secondary-color);
+    height: var(--footer-height);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.4);
+    margin-top: auto; /* Empuja el footer hacia abajo */
+}

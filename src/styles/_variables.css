@@ -1,0 +1,43 @@
+:root {
+    /* Paleta de Colores */
+    --primary-background: #1A1A2E; /* Azul Oscuro Muy Intenso */
+    --secondary-color: #0F3460;   /* Azul Zafiro Oscuro para tarjetas/modales */
+    --tertiary-color: #533483;    /* Púrpura Profundo */
+
+    --accent-primary: #E94560;    /* Rosa Fucsia Brillante */
+    --accent-secondary: #00E676;  /* Verde para éxito/completado (opcional) */
+
+    --text-light: #E0E0E0;        /* Gris Muy Claro */
+    --text-secondary: #A0A0A0;    /* Gris Medio */
+    --text-dark: #333;            /* Usar solo si es necesario en modo claro o excepciones */
+
+    --success-color: #4CAF50;     /* Verde para éxito */
+    --error-color: #F44336;       /* Rojo para errores */
+
+    /* Tipografía */
+    --font-heading: 'Orbitron', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Espaciado */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-xxl: 48px;
+
+    /* Border Radius */
+    --border-radius-sm: 6px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 12px;
+
+    /* Sombras */
+    --box-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+    --box-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --box-shadow-lg: 0 6px 18px rgba(0, 0, 0, 0.5);
+    --box-shadow-xl: 0 10px 30px rgba(0, 0, 0, 0.8);
+
+    /* Alturas */
+    --navbar-height: 70px;
+    --footer-height: 60px;
+}

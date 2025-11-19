@@ -1,0 +1,49 @@
+.app-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.page-wrapper {
+    flex-grow: 1; /* Permite que el contenido ocupe el espacio restante */
+    padding: var(--spacing-lg) 0;
+    min-height: calc(100vh - var(--navbar-height) - var(--footer-height));
+    position: relative; /* Importante para las transiciones de página */
+}
+
+/* Contenedores generales de las vistas */
+.library-container,
+.reviews-container,
+.stats-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing-lg);
+}
+
+.library-header,
+.reviews-header,
+.stats-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-xl);
+    flex-wrap: wrap; /* Para responsividad */
+    gap: var(--spacing-md);
+}
+
+@media (max-width: 768px) {
+    .library-header,
+    .reviews-header,
+    .stats-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .library-header h1,
+    .reviews-header h1,
+    .stats-header h1 {
+        font-size: 2rem;
+        margin-bottom: var(--spacing-md);
+    }
+    .page-wrapper {
+        padding: var(--spacing-md) 0;
+    }
+}
